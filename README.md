@@ -7,28 +7,36 @@
 
 两只披风小幽灵的 3D 模型合集：Blender 源文件、GLB 模型，以及 360° 环视 + 旋转跳跃动画的展示视频。
 
-![Carlton Snow & Carlton Smirk](showcase/Carlton_Showcase_NoText_Cover.jpg)
+![Carlton Snow & Carlton Smirk](showcase/Carlton_Showcase_DanceFirst_Cover.jpg)
 
-## 🎬 展示视频（无文字版）
+## 🎬 展示视频（双人舞先行 · 无文字版）
 
-**[showcase/Carlton_Showcase_NoText_1080p30.mp4](showcase/Carlton_Showcase_NoText_1080p30.mp4)** — 1920 × 1080 · 30 fps · 36.0 s · H.264 + AAC
+**[showcase/Carlton_Showcase_DanceFirst_1080p30.mp4](showcase/Carlton_Showcase_DanceFirst_1080p30.mp4)** — 1920 × 1080 · 30 fps · 36.0 s · H.264 + AAC
 
-纯展示：无标题、无字幕、无界面元素、无台标。只有模型、柔和的影棚背景、星光与原创配乐。
+无标题、无字幕、无界面文字。双形态同台开场跳舞，随后是 360° 模型展览与单人动画。
 
 | 时间 | 内容 |
 |---|---|
-| 00:00 | SNOW 静态模型 · 360° 环视 |
-| 00:07 | SMIRK 静态模型 · 360° 环视 |
-| 00:14 | SNOW 动画 · 旋转跳跃 |
-| 00:22 | SMIRK 动画 · 旋转跳跃 |
-| 00:29 | 双形态同台 · 同步跳舞 |
+| 00:00 | 双形态同台 · 同步跳舞 |
+| 00:07 | SNOW 静态模型 · 360° 环视 |
+| 00:14 | SMIRK 静态模型 · 360° 环视 |
+| 00:22 | SNOW 动画 · 旋转跳跃 |
+| 00:29 | SMIRK 动画 · 旋转跳跃 |
 
-封面：[showcase/Carlton_Showcase_NoText_Cover.jpg](showcase/Carlton_Showcase_NoText_Cover.jpg)。B 站投稿文案见 [showcase/bilibili_post.md](showcase/bilibili_post.md)。配乐为程序原创合成，无版权素材。
+封面：[showcase/Carlton_Showcase_DanceFirst_Cover.jpg](showcase/Carlton_Showcase_DanceFirst_Cover.jpg)。B 站投稿文案见 [showcase/bilibili_post.md](showcase/bilibili_post.md)。配乐为程序原创合成，无版权素材。
 
 <details>
-<summary>之前带标题与说明的版本（45.6 s）</summary>
+<summary>无文字版（先 360° 环视，后双人舞 · 36.0 s）</summary>
 
-**[showcase/Carlton_Showcase_1080p30.mp4](showcase/Carlton_Showcase_1080p30.mp4)** — 1920 × 1080 · 30 fps · 45.6 s · H.264 + AAC  
+**[showcase/Carlton_Showcase_NoText_1080p30.mp4](showcase/Carlton_Showcase_NoText_1080p30.mp4)** — 1920 × 1080 · 30 fps · 36.0 s  
+封面：[showcase/Carlton_Showcase_NoText_Cover.jpg](showcase/Carlton_Showcase_NoText_Cover.jpg)
+
+</details>
+
+<details>
+<summary>最初带标题与说明的版本（45.6 s）</summary>
+
+**[showcase/Carlton_Showcase_1080p30.mp4](showcase/Carlton_Showcase_1080p30.mp4)** — 1920 × 1080 · 30 fps · 45.6 s  
 封面与分镜：[showcase/Carlton_Showcase_Cover.jpg](showcase/Carlton_Showcase_Cover.jpg) / [showcase/Carlton_Showcase_Storyboard.jpg](showcase/Carlton_Showcase_Storyboard.jpg)
 
 </details>
