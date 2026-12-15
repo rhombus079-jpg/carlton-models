@@ -26,8 +26,9 @@
 00:43 片尾
 
 模型：Carlton Snow / Carlton Smirk
-工具：Blender 5.2
+工具：Blender 5.2.5
 角色、动画与配乐：原创制作
+GitHub：https://github.com/rhombus079-jpg/carlton-models
 
 ## 标签
 原创角色、3D建模、Blender、模型展示、角色设计、循环动画、小幽灵、卡尔顿、Carlton
