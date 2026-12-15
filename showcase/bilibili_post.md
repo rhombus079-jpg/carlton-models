@@ -23,11 +23,12 @@
 
 模型：Carlton Snow / Carlton Smirk
 工具：Blender 5.2.5
-角色、动画与配乐：原创制作
+本视频为《明日方舟》卡尔顿同人模型与「血狼破军」二创。
+模型、动画与配乐：本页作者制作（同人二创，非官方作品）
 GitHub：https://github.com/rhombus079-jpg/carlton-models
 
 ## 标签
-原创角色、3D建模、Blender、模型展示、角色设计、循环动画、小幽灵、卡尔顿、Carlton
+明日方舟、血狼破军、3D建模、Blender、模型展示、角色设计、循环动画、小幽灵、卡尔顿、Carlton
 
 ## 投稿操作
 1. 打开 B站创作中心 → 投稿 → 上传视频，选择 Carlton_Showcase_DanceFirst_1080p30.mp4。
