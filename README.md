@@ -7,32 +7,38 @@
 
 两只披风小幽灵的 3D 模型合集：Blender 源文件、GLB 模型，以及 360° 环视 + 旋转跳跃动画的展示视频。
 
-![Carlton Snow & Carlton Smirk](showcase/Carlton_Showcase_Cover.jpg)
+![Carlton Snow & Carlton Smirk](showcase/Carlton_Showcase_NoText_Cover.jpg)
 
-## 🎬 展示视频
+## 🎬 展示视频（无文字版）
 
-**[showcase/Carlton_Showcase_1080p30.mp4](showcase/Carlton_Showcase_1080p30.mp4)** — 1920 × 1080 · 30 fps · 45.6 s · H.264 + AAC
+**[showcase/Carlton_Showcase_NoText_1080p30.mp4](showcase/Carlton_Showcase_NoText_1080p30.mp4)** — 1920 × 1080 · 30 fps · 36.0 s · H.264 + AAC
+
+纯展示：无标题、无字幕、无界面元素、无台标。只有模型、柔和的影棚背景、星光与原创配乐。
 
 | 时间 | 内容 |
 |---|---|
-| 00:00 | 开场 |
-| 00:04 | SNOW 静态模型 · 360° 环视 |
-| 00:12 | SMIRK 静态模型 · 360° 环视 |
-| 00:19 | “现在，动起来。” |
-| 00:21 | SNOW 动画 · 旋转跳跃 |
-| 00:28 | SMIRK 动画 · 旋转跳跃 |
-| 00:36 | 双形态同台 · 同步跳舞 |
-| 00:43 | 片尾 |
+| 00:00 | SNOW 静态模型 · 360° 环视 |
+| 00:07 | SMIRK 静态模型 · 360° 环视 |
+| 00:14 | SNOW 动画 · 旋转跳跃 |
+| 00:22 | SMIRK 动画 · 旋转跳跃 |
+| 00:29 | 双形态同台 · 同步跳舞 |
 
-封面与分镜：[showcase/Carlton_Showcase_Cover.jpg](showcase/Carlton_Showcase_Cover.jpg) / [showcase/Carlton_Showcase_Storyboard.jpg](showcase/Carlton_Showcase_Storyboard.jpg)。  
-B 站投稿文案见 [showcase/bilibili_post.md](showcase/bilibili_post.md)。配乐为程序原创合成，无版权素材。
+封面：[showcase/Carlton_Showcase_NoText_Cover.jpg](showcase/Carlton_Showcase_NoText_Cover.jpg)。B 站投稿文案见 [showcase/bilibili_post.md](showcase/bilibili_post.md)。配乐为程序原创合成，无版权素材。
+
+<details>
+<summary>之前带标题与说明的版本（45.6 s）</summary>
+
+**[showcase/Carlton_Showcase_1080p30.mp4](showcase/Carlton_Showcase_1080p30.mp4)** — 1920 × 1080 · 30 fps · 45.6 s · H.264 + AAC  
+封面与分镜：[showcase/Carlton_Showcase_Cover.jpg](showcase/Carlton_Showcase_Cover.jpg) / [showcase/Carlton_Showcase_Storyboard.jpg](showcase/Carlton_Showcase_Storyboard.jpg)
+
+</details>
 
 ## 📁 仓库内容
 
 - **models/** — 静态模型：.blend 源文件 + .glb（glTF 2.0）
 - **animations/** — 带「旋转跳跃」动作的 .blend，以及 .mp4 / .gif 预览
 - **previews/** — 高清静态预览图（正面、斜侧、底部、面部特写）
-- **showcase/** — 展示成片、封面、分镜图与 B 站投稿文案
+- **showcase/** — 无文字展示成片与封面、带文字旧版、分镜图与 B 站投稿文案
 
 ## 🧬 模型信息
 
